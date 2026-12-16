@@ -56,3 +56,7 @@ When fetching URLs (job listings, company pages):
 1. Try WebFetch first
 2. If content is empty or JS-rendered, fall back to browser MCP
 3. If both fail, ask for pasted content
+
+## Example Content Rule
+
+Demo pages, examples, and sample output in this repo must use fictional people. Never publish a real person's name, employer, level, compensation, or career plans, even from a real session.
