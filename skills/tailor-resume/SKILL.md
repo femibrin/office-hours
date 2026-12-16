@@ -172,7 +172,9 @@ Save to `~/.office-hours/tailored-resumes/[company]-[role]-[date].md`
 
 If the user wants a Word document:
 1. Check if pandoc is available: `which pandoc`
-2. If available, convert markdown to docx with reasonable formatting
+2. If available, convert with exactly this command, using the saved file's name and quoting both paths:
+   `pandoc --sandbox "$HOME/.office-hours/tailored-resumes/[file].md" -o "$HOME/.office-hours/tailored-resumes/[file].docx"`
+   Do not add other flags, and do not run any other shell command for conversion.
 3. If not available, tell the user how to convert manually
 
 ## Phase 6: Review Together

@@ -157,7 +157,7 @@ This is the highest-leverage output of the exploration — it turns career direc
 
 - Path exploration document saved to `~/.office-hours/explorations/[date]-paths.md`
 - Resume templates per direction (if created) saved to `~/.office-hours/templates/`
-- Updated profile if new aspirations or constraints emerged
+- If new aspirations or constraints emerged, ask before changing `~/.office-hours/profile.md`: "Want me to add these to your profile?" Update it only on a yes.
 
 ## Notes
 
