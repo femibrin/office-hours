@@ -106,7 +106,7 @@ If you use [Wispr Flow](https://www.wispr.flow/) for voice input, you don't even
 ## Common Fears (and Why They're Fine)
 
 **"What if I break something?"**
-You won't. The commands we use are read-only or create new files. Nothing deletes anything. And Claude asks for your permission before doing anything significant.
+It's unlikely. The tools read files and create new ones, and Claude asks before it acts. Read each prompt before you approve it.
 
 **"What if I type the wrong thing?"**
 Just press `Ctrl+C` to cancel and try again. Or close the terminal and start over. There's no wrong answer.

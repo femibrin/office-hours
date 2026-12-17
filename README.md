@@ -107,7 +107,7 @@ When you type `/office-hours:assess-opportunity`, Claude Code reads the skill de
 - **Parallel agents** — Interview prep runs 4 research agents simultaneously. Career board launches 5-7 advisors at once. Research happens fast.
 - **Profile-aware** — Once you run `/office-hours:baseline`, every tool knows your background, skills, aspirations, and constraints. No re-explaining yourself.
 - **Resilient fetching** — Job listing URLs get fetched automatically, with fallback to browser automation, with fallback to "just paste it."
-- **Local storage** — All your data stays on your machine at `~/.office-hours/`. Nothing leaves your laptop.
+- **Local storage** — Everything the tools save lives on your machine at `~/.office-hours/`. What you type and share goes to Anthropic to run Claude, the same as any Claude conversation.
 
 ---
 
@@ -180,7 +180,7 @@ The architecture patterns are transferable to any agent framework. The skill fil
 
 **Is my data private?**
 
-Yes. Everything stays on your machine at `~/.office-hours/`. Nothing is sent anywhere except through Claude Code's normal model calls. No analytics, no tracking, no external storage.
+Your files are. Everything the tools save stays on your machine at `~/.office-hours/`. What you share in a session, including your resume, goes to Anthropic to run Claude, and research uses web search. Office Hours adds no analytics, tracking, or storage of its own.
 
 **Can I customize the tools?**
 
