@@ -26,13 +26,13 @@ You don't need to know how to code. You don't need to be technical. If you can o
 
 **The deep path** — for career inflection points:
 ```
-/baseline → /explore-paths → resume templates → /tailor-resume → /prep-interview
+/office-hours:baseline → /office-hours:explore-paths → resume templates → /office-hours:tailor-resume → /office-hours:prep-interview
 ```
 Build a profile, explore directions, create resume templates for each path, then tailor and prep as opportunities come up. This is the most powerful flow.
 
 **The quick path** — for "I need this now":
 ```
-/tailor-resume → paste resume + paste JD → tailored resume
+/office-hours:tailor-resume → paste resume + paste JD → tailored resume
 ```
 No profile, no setup. Just results.
 

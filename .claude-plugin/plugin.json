@@ -1,0 +1,10 @@
+{
+  "name": "office-hours",
+  "description": "Career preparation tools: build a career profile, explore paths, assess jobs, tailor resumes, prep for interviews, and convene a career board.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Femi Brinson"
+  },
+  "repository": "https://github.com/femibrin/office-hours",
+  "license": "MIT"
+}

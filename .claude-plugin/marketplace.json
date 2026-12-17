@@ -1,0 +1,14 @@
+{
+  "name": "femibrin",
+  "description": "Office Hours career preparation tools for Claude Code.",
+  "owner": {
+    "name": "Femi Brinson"
+  },
+  "plugins": [
+    {
+      "name": "office-hours",
+      "source": "./",
+      "description": "Career preparation tools for Claude Code."
+    }
+  ]
+}

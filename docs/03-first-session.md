@@ -6,10 +6,9 @@ You've installed everything. Now let's use it.
 
 ## Start Claude Code
 
-Open your terminal and navigate to the Office Hours folder:
+Open your terminal and start Claude Code:
 
 ```bash
-cd ~/Documents/office-hours
 claude
 ```
 
@@ -17,10 +16,10 @@ Claude Code starts up. You'll see a cursor waiting for input.
 
 ---
 
-## Type `/start`
+## Type `/office-hours:start`
 
 ```
-/start
+/office-hours:start
 ```
 
 This is the welcome screen. It gives you a quick primer on Claude Code (how to type, how slash commands work, how to stop) and shows you all the available tools.
@@ -28,17 +27,17 @@ This is the welcome screen. It gives you a quick primer on Claude Code (how to t
 At the end, you'll see:
 
 **"What sounds right for you?"**
-1. I want the full experience — let's start with `/baseline`
-2. I just need to tailor my resume for a job — `/tailor-resume`
-3. I want my resume reviewed — `/resume-review`
-4. I have a specific job I want to analyze — `/assess-opportunity`
+1. I want the full experience — let's start with `/office-hours:baseline`
+2. I just need to tailor my resume for a job — `/office-hours:tailor-resume`
+3. I want my resume reviewed — `/office-hours:resume-review`
+4. I have a specific job I want to analyze — `/office-hours:assess-opportunity`
 5. Tell me more about a specific tool first
 
 Pick whichever feels right. Here's what each path looks like:
 
 ---
 
-## Option 1: The Full Experience (`/baseline`)
+## Option 1: The Full Experience (`/office-hours:baseline`)
 
 **Time:** 5-10 minutes
 
@@ -50,14 +49,14 @@ This builds your career profile — the foundation that makes every other tool s
 
 At the end, you'll have a career profile saved on your machine. Every other tool uses it as context.
 
-**What's next after `/baseline`:**
-- `/explore-paths` — deep dive into those career directions with real market research
-- `/assess-opportunity` — analyze a specific job listing
-- `/resume-review` — get your resume reviewed
+**What's next after `/office-hours:baseline`:**
+- `/office-hours:explore-paths` — deep dive into those career directions with real market research
+- `/office-hours:assess-opportunity` — analyze a specific job listing
+- `/office-hours:resume-review` — get your resume reviewed
 
 ---
 
-## Option 2: Quick Resume Tailoring (`/tailor-resume`)
+## Option 2: Quick Resume Tailoring (`/office-hours:tailor-resume`)
 
 **Time:** 5-10 minutes
 
@@ -70,7 +69,7 @@ The system analyzes the JD, figures out what to emphasize, and rewrites your bul
 
 ---
 
-## Option 3: Resume Review (`/resume-review`)
+## Option 3: Resume Review (`/office-hours:resume-review`)
 
 **Time:** 5-10 minutes
 
@@ -97,15 +96,15 @@ No profile needed. Share your resume and get specific feedback:
 
 | Command | What It Does | Needs Profile? |
 |---------|-------------|----------------|
-| `/start` | Welcome + Claude Code primer | No |
-| `/baseline` | Build your career profile | No — this creates it |
-| `/explore-paths` | Explore career directions + create resume templates | Yes |
-| `/assess-opportunity` | Analyze a job listing | Yes |
-| `/deep-dive-role` | Research a role or company | Optional |
-| `/career-board` | Get advice from a board of advisors | Yes |
-| `/tailor-resume` | Tailor your resume for a role | **No** |
-| `/prep-interview` | Prepare for an interview | Yes |
-| `/resume-review` | Get your resume reviewed | **No** |
+| `/office-hours:start` | Welcome + Claude Code primer | No |
+| `/office-hours:baseline` | Build your career profile | No — this creates it |
+| `/office-hours:explore-paths` | Explore career directions + create resume templates | Yes |
+| `/office-hours:assess-opportunity` | Analyze a job listing | Yes |
+| `/office-hours:deep-dive-role` | Research a role or company | Optional |
+| `/office-hours:career-board` | Get advice from a board of advisors | Yes |
+| `/office-hours:tailor-resume` | Tailor your resume for a role | **No** |
+| `/office-hours:prep-interview` | Prepare for an interview | Yes |
+| `/office-hours:resume-review` | Get your resume reviewed | **No** |
 
 ---
 
@@ -114,14 +113,14 @@ No profile needed. Share your resume and get specific feedback:
 If you have 30-45 minutes and want the full experience:
 
 ```
-/baseline          → Build your profile (5-10 min)
+/office-hours:baseline          → Build your profile (5-10 min)
     ↓
-/explore-paths     → Explore 2-3 career directions (10-15 min)
+/office-hours:explore-paths     → Explore 2-3 career directions (10-15 min)
                      → Creates a resume template for each direction
     ↓
-/assess-opportunity → Analyze a specific job (5-10 min)
+/office-hours:assess-opportunity → Analyze a specific job (5-10 min)
     ↓
-/tailor-resume     → Tailor the right template for that job (5-10 min)
+/office-hours:tailor-resume     → Tailor the right template for that job (5-10 min)
 ```
 
 After this, you'll have:
@@ -134,4 +133,4 @@ That's a full career session in under an hour.
 
 ---
 
-**You're ready. Open your terminal and type `/start`.**
+**You're ready. Open your terminal and type `/office-hours:start`.**

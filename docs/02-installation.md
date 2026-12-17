@@ -1,6 +1,6 @@
 # Installation
 
-Three things to install: Node.js, Claude Code, and a Claude subscription. Takes about 15 minutes.
+Three steps: get a Claude subscription, install Claude Code, and add Office Hours. Takes about 10 minutes.
 
 Never used a terminal before? Read [What Is a Terminal? →](./00-what-is-a-terminal.md) first. It takes 2 minutes and will make everything below make sense.
 
@@ -16,36 +16,7 @@ You'll see a window with a blinking cursor. This is where everything happens.
 
 ---
 
-## Step 2: Check for Node.js
-
-Claude Code requires Node.js version 18 or higher. Check if you have it:
-
-```bash
-node --version
-```
-
-You should see something like `v20.11.0` or higher. If you see `v18` or above, you're good — skip to Step 3.
-
-**If you see "command not found" or a version below 18:**
-
-Mac:
-```bash
-brew install node
-```
-
-Don't have Homebrew? Install it first:
-```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
-Then run `brew install node`.
-
-Windows: Download the installer from [nodejs.org](https://nodejs.org/) and run it. Choose the LTS version.
-
-After installing, close and reopen your terminal, then run `node --version` again to verify.
-
----
-
-## Step 3: Get a Claude Subscription
+## Step 2: Get a Claude Subscription
 
 Claude Code requires a paid Claude subscription. The free tier does not work.
 
@@ -56,7 +27,7 @@ If you already have a Claude Pro or Max subscription, you're set.
 
 ---
 
-## Step 4: Install Claude Code
+## Step 3: Install Claude Code
 
 Mac:
 ```bash
@@ -72,7 +43,7 @@ This takes about 30 seconds.
 
 ---
 
-## Step 5: Verify the Installation
+## Step 4: Verify the Installation
 
 Close and reopen your terminal (important — this refreshes your path). Then:
 
@@ -94,43 +65,36 @@ Once logged in, you can type `/doctor` to run a system check. You should see all
 
 ---
 
-## Step 6: Download Office Hours
+## Step 5: Add Office Hours
 
-Now download the career tools:
-
-```bash
-cd ~/Documents
-git clone https://github.com/femibrin/office-hours.git
-cd office-hours
-```
-
-**Don't have git?** If you see "command not found":
-
-Mac:
-```bash
-xcode-select --install
-```
-Follow the prompts, then try the `git clone` command again.
-
-**Don't have a GitHub account?** You don't need one. You can download the repo directly from [github.com/femibrin/office-hours](https://github.com/femibrin/office-hours) by clicking the green "Code" button and choosing "Download ZIP." Unzip it and continue from there.
-
----
-
-## Verify Everything Works
-
-From inside the `office-hours` directory, start Claude Code:
+Start Claude Code:
 
 ```bash
 claude
 ```
 
-You should see Claude Code start up. Type:
+Then type these two lines inside Claude Code, pressing Enter after each:
 
 ```
-/start
+/plugin marketplace add femibrin/office-hours
+/plugin install office-hours@femibrin
 ```
 
-If you see the "Welcome to Office Hours" message with the tool list, you're ready to go.
+The first line tells Claude Code where Office Hours lives. The second installs it. You only do this once.
+
+**See an error about git?** On a Mac, open a new terminal window and run `xcode-select --install`, follow the prompts, then try again.
+
+---
+
+## Verify Everything Works
+
+Inside Claude Code, type:
+
+```
+/office-hours:start
+```
+
+If you see the "Welcome to Office Hours" message with the tool list, you're ready to go. If the command isn't found, close Claude Code, run `claude` again, and retry.
 
 ---
 
@@ -139,14 +103,11 @@ If you see the "Welcome to Office Hours" message with the tool list, you're read
 **"command not found: claude"**
 Close and reopen your terminal. If it still doesn't work, try opening a new terminal tab (`Cmd+T` on Mac).
 
-**"command not found: node"**
-Node.js isn't installed. Go back to Step 2.
-
 **Authentication issues with Claude**
 Make sure your Claude subscription is active at [claude.ai](https://claude.ai). Then run `claude` and re-authenticate.
 
 **"I'm stuck"**
-Close the terminal, open a new one, and start from Step 6. If Claude Code is installed, you just need to `cd ~/Documents/office-hours && claude` and type `/start`.
+Close the terminal, open a new one, and start from Step 5. If Claude Code and Office Hours are installed, you just need to run `claude` and type `/office-hours:start`.
 
 ---
 

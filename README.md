@@ -15,8 +15,8 @@ These tools are that practice, systematized. They encode how I actually think ab
 New to all of this? Start here. You don't need to be technical.
 
 1. **[What Is a Terminal?](./docs/00-what-is-a-terminal.md)** — 2 minutes. Covers what a terminal is, how to open one, and the 5 commands you need.
-2. **[Installation](./docs/02-installation.md)** — 15 minutes. Install Node.js, Claude Code, and get your Claude subscription. Works on Mac and Windows.
-3. **[Your First Session](./docs/03-first-session.md)** — What to expect when you type `/start`.
+2. **[Installation](./docs/02-installation.md)** — 15 minutes. Install Claude Code, get your Claude subscription, and add Office Hours. Works on Mac and Windows.
+3. **[Your First Session](./docs/03-first-session.md)** — What to expect when you type `/office-hours:start`.
 
 Or read the **[full introduction](./docs/01-introduction.md)** for an overview of everything Office Hours can do.
 
@@ -32,20 +32,20 @@ Or read the **[full introduction](./docs/01-introduction.md)** for an overview o
 
 ```bash
 # 1. Install Claude Code (if you haven't)
-# Visit: https://docs.anthropic.com/en/docs/claude-code
+# Visit: https://code.claude.com/docs/en/setup
 
-# 2. Clone this repo
-git clone https://github.com/femibrin/office-hours.git
-cd office-hours
-
-# 3. Start Claude Code
+# 2. Start Claude Code
 claude
 
-# 4. Type /start — it'll walk you through everything
-/start
+# 3. Add Office Hours (type these inside Claude Code)
+/plugin marketplace add femibrin/office-hours
+/plugin install office-hours@femibrin
+
+# 4. Type /office-hours:start — it'll walk you through everything
+/office-hours:start
 ```
 
-That's it. No dependencies, no API keys beyond Claude Code. `/start` gives you a primer on Claude Code, shows you all the tools, and gets you going.
+That's it. No dependencies, no API keys beyond Claude Code. `/office-hours:start` gives you a primer on Claude Code, shows you all the tools, and gets you going.
 
 **Voice input (optional):** These tools work great by typing, but even better by voice. If you'd rather talk than type, check out [Wispr Flow](https://www.wispr.flow/) — it lets you dictate anywhere on your Mac. You'll see multiple-choice prompts throughout (just say "option 2"). Femi uses it daily and recommends setting it up before you start.
 
@@ -55,39 +55,39 @@ That's it. No dependencies, no API keys beyond Claude Code. `/start` gives you a
 
 | Command | What It Does |
 |---------|-------------|
-| `/start` | **Start here** — Claude Code primer + toolkit overview |
-| `/baseline` | Build your career profile — the foundation everything else uses |
-| `/explore-paths` | Deep dive into career directions: where you've been, where you could go |
-| `/assess-opportunity` | Analyze a job listing: company research, fit scoring, honest assessment |
-| `/deep-dive-role` | Thorough research on a role, team, or company |
-| `/career-board` | Assemble a personal board of directors for a career decision |
-| `/tailor-resume` | Tailor your resume for a specific job listing |
-| `/prep-interview` | Multi-agent interview prep: company, role, email search, questions |
-| `/resume-review` | Resume critique with specific, actionable feedback |
+| `/office-hours:start` | **Start here** — Claude Code primer + toolkit overview |
+| `/office-hours:baseline` | Build your career profile — the foundation everything else uses |
+| `/office-hours:explore-paths` | Deep dive into career directions: where you've been, where you could go |
+| `/office-hours:assess-opportunity` | Analyze a job listing: company research, fit scoring, honest assessment |
+| `/office-hours:deep-dive-role` | Thorough research on a role, team, or company |
+| `/office-hours:career-board` | Assemble a personal board of directors for a career decision |
+| `/office-hours:tailor-resume` | Tailor your resume for a specific job listing |
+| `/office-hours:prep-interview` | Multi-agent interview prep: company, role, email search, questions |
+| `/office-hours:resume-review` | Resume critique with specific, actionable feedback |
 
 ### Choose Your Own Adventure
 
 **The deep path** — figure out where you're going, then build the infrastructure to get there:
 
 ```
-/baseline          → Build your career profile (once)
+/office-hours:baseline          → Build your career profile (once)
     ↓
-/explore-paths     → Explore 2-3 career directions
+/office-hours:explore-paths     → Explore 2-3 career directions
     ↓                 → Creates a resume template for each direction
-/assess-opportunity → Analyze a specific role
+/office-hours:assess-opportunity → Analyze a specific role
     ↓
-/tailor-resume     → Auto-selects the best template and tailors it
+/office-hours:tailor-resume     → Auto-selects the best template and tailors it
     ↓
-/prep-interview    → Prepare for the interview
+/office-hours:prep-interview    → Prepare for the interview
 ```
 
-This is the most powerful flow. After `/explore-paths`, you'll have resume templates optimized for each career direction — so every time you run `/tailor-resume`, the system picks the right template and tailors from there. Same as having three versions of your resume ready to go.
+This is the most powerful flow. After `/office-hours:explore-paths`, you'll have resume templates optimized for each career direction — so every time you run `/office-hours:tailor-resume`, the system picks the right template and tailors from there. Same as having three versions of your resume ready to go.
 
 **The quick path** — you know what you want, just need the output:
 
 ```
-/tailor-resume     → Paste your resume + paste a JD → get a tailored resume
-/resume-review     → Paste your resume → get specific feedback
+/office-hours:tailor-resume     → Paste your resume + paste a JD → get a tailored resume
+/office-hours:resume-review     → Paste your resume → get specific feedback
 ```
 
 No profile, no templates, no setup. Just in and out.
@@ -98,14 +98,14 @@ No profile, no templates, no setup. Just in and out.
 
 Each tool is a **Claude Code slash command** backed by a skill file — a markdown document that defines a multi-step workflow with research mandates, structured output, and decision points.
 
-When you type `/assess-opportunity`, Claude Code reads the skill definition and executes it: fetching the job listing, running parallel research agents, scoring your fit, and presenting the results with clear next steps.
+When you type `/office-hours:assess-opportunity`, Claude Code reads the skill definition and executes it: fetching the job listing, running parallel research agents, scoring your fit, and presenting the results with clear next steps.
 
 **Key patterns:**
 
 - **Multiple-choice prompts** — At every decision point, you get numbered options. Easy to respond by voice ("option 2") or keyboard. You can always ignore the menu and just talk.
 - **Bring your own resume** — If you have a resume, the tools update your bullets and positioning without touching your formatting. If you don't have one yet, there's a blank template to start from.
 - **Parallel agents** — Interview prep runs 4 research agents simultaneously. Career board launches 5-7 advisors at once. Research happens fast.
-- **Profile-aware** — Once you run `/baseline`, every tool knows your background, skills, aspirations, and constraints. No re-explaining yourself.
+- **Profile-aware** — Once you run `/office-hours:baseline`, every tool knows your background, skills, aspirations, and constraints. No re-explaining yourself.
 - **Resilient fetching** — Job listing URLs get fetched automatically, with fallback to browser automation, with fallback to "just paste it."
 - **Local storage** — All your data stays on your machine at `~/.office-hours/`. Nothing leaves your laptop.
 
@@ -123,31 +123,24 @@ You don't need voice tools. Everything works perfectly typed. But if you're the 
 
 ```
 office-hours/
-├── .claude/
-│   └── commands/          ← Slash command entry points
-│       ├── start.md           ← Start here (Claude Code primer)
-│       ├── baseline.md
-│       ├── assess-opportunity.md
-│       ├── deep-dive-role.md
-│       ├── career-board.md
-│       ├── tailor-resume.md
-│       ├── prep-interview.md
-│       └── resume-review.md
-├── skills/                ← Full skill definitions
+├── .claude-plugin/
+│   ├── plugin.json        ← Plugin manifest
+│   └── marketplace.json   ← Lets you install straight from this repo
+├── skills/                ← One folder per tool
+│   ├── start/                 ← Start here (Claude Code primer)
 │   ├── baseline/
 │   ├── explore-paths/
 │   ├── assess-opportunity/
 │   ├── deep-dive-role/
 │   ├── career-board/
-│   ├── tailor-resume/
+│   ├── tailor-resume/         ← Includes the blank resume template
+│   ├── prep-interview/
 │   └── resume-review/
-├── templates/
-│   └── resume-template.md ← Blank resume for users who don't have one
-├── CLAUDE.md              ← Project context for Claude Code
+├── docs/                  ← Getting-started guides
 └── README.md
 ```
 
-The commands in `.claude/commands/` are thin wrappers — they load the corresponding skill file and execute it. The skill files in `skills/` contain the full workflow logic: phases, prompts, output schemas, and agent orchestration instructions.
+Office Hours is a Claude Code plugin. Each skill file in `skills/` contains the full workflow logic: phases, prompts, output schemas, and agent orchestration instructions. Every skill also carries the same short set of safety rules about where it saves and how it treats web pages and emails.
 
 ---
 
@@ -159,7 +152,7 @@ The commands in `.claude/commands/` are thin wrappers — they load the correspo
 
 **The coach's instinct.** Good career preparation isn't just research — it's asking the right questions first. What are you most worried about? Where's the gap in your story? What does this interviewer actually care about? These tools guide the thinking, not just produce answers.
 
-**Profile-aware.** Run `/baseline` once and every tool starts from a deep understanding of who you are, what you've done, and where you want to go. No cold starts.
+**Profile-aware.** Run `/office-hours:baseline` once and every tool starts from a deep understanding of who you are, what you've done, and where you want to go. No cold starts.
 
 ---
 
@@ -170,7 +163,7 @@ The commands in `.claude/commands/` are thin wrappers — they load the correspo
 
 **Optional but nice:**
 - [Wispr Flow](https://www.wispr.flow/) or another voice input tool
-- Gmail MCP connection (for recruiter email search in `/prep-interview`)
+- Gmail MCP connection (for recruiter email search in `/office-hours:prep-interview`)
 - Browser MCP (for fetching JS-rendered job listings)
 
 ---
